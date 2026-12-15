@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sandip Mahale 👋
 
-<!--
-**M5andip/M5andip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a cybersecurity learner building hands-on projects in **network traffic analysis** and **defensive security**. I use isolated, authorized labs to practice and document what I learn.
 
-Here are some ideas to get you started:
+### Focus areas
+- Network traffic analysis and basic SOC investigation
+- Network security fundamentals
+- Web application security fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools I'm practicing
+`Wireshark` · `Nmap` · `Linux` · `Python`
+
+### Featured project
+- [Network Traffic Analysis with Wireshark](https://github.com/M5andip/network-traffic-analysis-wireshark) — an isolated lab investigating a packet capture, identifying scan traffic, and documenting defensive findings.
+
+I'm continuing to build practical skills and share clear, reproducible learning projects here.
