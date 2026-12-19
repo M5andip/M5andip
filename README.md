@@ -55,4 +55,4 @@ A curated, open-source, defense-first list. Use only on systems you own or have 
 
 ## 📫 Connect
 
-<!-- Add your links here, e.g. LinkedIn, TryHackMe, email -->
+[LinkedIn](https://linkedin.com/in/sandip-m-8b5a78217)
