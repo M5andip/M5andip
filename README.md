@@ -55,4 +55,6 @@ A curated, open-source, defense-first list. Use only on systems you own or have 
 
 ## 📫 Connect
 
-[LinkedIn](https://linkedin.com/in/sandip-m-8b5a78217)
+## 📫 Connect
+
+<a href="https://linkedin.com/in/sandip-m-8b5a78217"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
